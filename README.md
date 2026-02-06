@@ -1,0 +1,2 @@
+# kosenr
+localfile"kosen"のリポジトリ
